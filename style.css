@@ -1,0 +1,188 @@
+body{
+    background-color: black;
+}
+.logo{
+    height: 70px;
+    width: 70px;
+    position: absolute;
+    left: 30px;
+    margin-top: 10px;
+}
+.about{
+    position: absolute;
+    right: 50px;
+    cursor: pointer;
+    display: flex;
+    gap: 20px;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding:15px 40px;
+    height: 50px;
+}
+.navbar-center{
+    display: flex;
+    gap: 40px;
+}
+#text{
+    color: white;
+    background-color: black;
+    border: none;
+    font-size: 15px;
+    cursor:pointer;
+    font-family: "Inter", sans-serif;
+    letter-spacing: 2px;
+}
+#text:hover{
+    transform: translateY(-1px) scale(1.1);
+    transition: 0.3s;
+    color:#1C69D4;
+}
+.hamburger{
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    margin-left: 60px;
+    top: 15px;
+    color: #1C69D4;
+    cursor: pointer;
+}
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+.bmw_photo{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 80vh;  
+    width: auto;
+    animation: slideInRight 1.5s ease-out forwards;
+}
+@keyframes slideInRight {
+    from{
+        transform: translateX(200px) scale(0.75);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0) scale(1);
+        opacity: 1;
+    }
+}
+#slogan{
+    color: white;
+    font-family: "Oswald", sans-serif;
+    margin-left: 105px;
+    letter-spacing: 2px;
+    margin-top: 80px;
+    margin-bottom: 0px;
+    word-spacing: 5px;
+}
+.blue{
+    color:#1C69D4;
+    font-style:italic;
+    font-size: 25px;
+    word-spacing: 2px;
+}
+.hero-text h1{
+    color: #1C69D4;
+    font-family: "Bebas Neue", serif;
+    font-size: 5em;
+    letter-spacing: 5px;
+    margin-left: 105px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.hero-text{
+    animation: fadeUp 1.5s ease forwards;
+    animation-delay: 0s;
+}
+@keyframes fadeUp {
+    from{
+        transform: translateY(30px) scale(0.95);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+#subtitle{
+    color: white;
+    font-family: "Beiruti", sans-serif;
+    margin-left: 105px;
+    font-size: 27px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-top: 0;
+}
+.cta{
+    background: #1C69D4;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 8px;
+    margin-left: 105px;
+    font-weight: 300;
+    border: none;
+    cursor: pointer;
+}
+.cta:hover{
+    transform: translateY(-3px);
+    transition: 0.25s;
+}
+.stats{
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    padding: 10px;
+    margin-top: 0;
+    justify-content: center;
+    animation: idontknow 5s ease-out forwards;
+}
+@keyframes idontknow{
+    from{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.features{ 
+    background-color: #0f0f11;
+    border-radius: 10px;
+    width: 380px;
+    height: auto;
+    border: 1.5px solid #031f47;
+}
+.features:hover{
+    transform: translateY(-5px) scale(1.05);
+    transition: 0.25s;
+}
+.features h2{
+    color: #ffffff;
+    margin-left: 20px;
+    margin-top: 15px;
+    padding: 5px;
+    font-family: "Inter", sans-serif;
+    font-size: 27px;
+    margin-bottom: 0px;
+}
+.features dd{
+    color:  whitesmoke;
+    font-family: "Beiruti", serif;
+    font-size: 20px;
+    color:#b6bfcc;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.features li{
+    color:whitesmoke;
+    padding: 10px;
+    font-family: "Inter", sans-serif;
+}
